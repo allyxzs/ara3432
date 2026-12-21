@@ -1,0 +1,10 @@
+name: ara3432
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Squash & Melons Sowing Calendar — turns a sowing day for squash vines into germination, harvest and succession dates (ARA 3432, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3432:
+    main: src/main.cr
